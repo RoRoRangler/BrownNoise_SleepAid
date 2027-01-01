@@ -1,0 +1,45 @@
+# Rust Build Artifacts
+/target/
+**/*.rs.bk
+*.pdb
+
+# macOS Metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Local Bundles & Distribution Artifacts
+*.dmg
+*.app
+*.app/
+*.pkg
+*.zip
+*.tar.gz
+legacy_prototypes/
+
+# Local Application Data, Logs & Temp Files
+settings.json
+sleep_history.json
+*.log
+*.tmp
+*.bak
+
+# Environment Variables, Secrets & Keys
+.env
+.env.*
+*.pem
+*.key
+*.cert
+*.p12
+*.keystore
+
+# Editor & IDE Directories
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

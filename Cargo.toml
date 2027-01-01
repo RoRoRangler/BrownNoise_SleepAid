@@ -1,0 +1,48 @@
+[package]
+name = "brown_noise_rust"
+version = "4.1.0"
+edition = "2021"
+rust-version = "1.95"
+license = "MIT"
+description = "Offline, formally verified brown-noise and bedtime routine desktop app in safe Rust"
+readme = "README.md"
+keywords = ["audio", "dsp", "brown-noise", "sleep", "rust"]
+categories = ["multimedia::audio", "gui"]
+exclude = [".github/", "build_dmg.sh", "deny.toml", "scripts/", "CITATION.cff"]
+
+[lib]
+name = "brown_noise_core"
+crate-type = ["rlib"]
+path = "src/lib.rs"
+
+[[bin]]
+name = "brown_noise_rust"
+path = "src/main.rs"
+
+[dependencies]
+cpal = "0.18"
+eframe = { version = "0.38", default-features = false, features = ["default_fonts", "glow", "links", "wayland", "x11"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+jiff = { version = "1.1", default-features = false, features = ["std", "tz-system", "tzdb-bundle-platform", "tzdb-zoneinfo", "tzdb-concatenated", "serde"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.158"
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+unreachable_pub = "warn"
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(kani)'] }
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
+incremental = false

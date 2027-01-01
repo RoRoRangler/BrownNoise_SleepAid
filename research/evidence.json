@@ -1,0 +1,166 @@
+{
+  "reviewed": "2026-12-30",
+  "intro": "Research context only, not proof of clinical effectiveness. This app is an offline sound and bedtime-routine tool; it has not been clinically validated to diagnose, treat, or monitor any sleep disorder.",
+  "references": [
+    {
+      "id": "zhou2012",
+      "title": "Pink noise: effect on complexity synchronization of brain activity and sleep consolidation",
+      "authors": "Zhou, Liu et al.",
+      "year": "2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22726808/"
+    },
+    {
+      "id": "papalambros2017",
+      "title": "Acoustic Enhancement of Sleep Slow Oscillations and Concomitant Memory Improvement in Older Adults",
+      "authors": "Papalambros, Santostasi et al.",
+      "year": "2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28337134/"
+    },
+    {
+      "id": "stanchina2005",
+      "title": "The influence of white noise on sleep in subjects exposed to ICU noise",
+      "authors": "Stanchina, Abu-Hijleh et al.",
+      "year": "2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16139772/"
+    },
+    {
+      "id": "jirakittayakorn2017",
+      "title": "Brain Responses to a 6-Hz Binaural Beat: Effects on General Theta Rhythm and Frontal Midline Theta Activity",
+      "authors": "Jirakittayakorn, Wongsawat",
+      "year": "2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28701912/"
+    },
+    {
+      "id": "padmanabhan2005",
+      "title": "A prospective, randomised, controlled study examining binaural beat audio and pre-operative anxiety in patients undergoing general anaesthesia for day case surgery",
+      "authors": "Padmanabhan, Hildreth et al.",
+      "year": "2005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16115248/"
+    },
+    {
+      "id": "lehrer2014",
+      "title": "Heart rate variability biofeedback: how and why does it work?",
+      "authors": "Lehrer, Gevirtz",
+      "year": "2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25101026/"
+    },
+    {
+      "id": "laborde2017",
+      "title": "Heart Rate Variability and Cardiac Vagal Tone in Psychophysiological Research - Recommendations for Experiment Planning, Data Analysis, and Data Reporting",
+      "authors": "Laborde, Mosley et al.",
+      "year": "2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28265249/"
+    },
+    {
+      "id": "gould2017",
+      "title": "Mind-wandering and alterations to default mode network connectivity when listening to naturalistic versus artificial sounds",
+      "authors": "Gould van Praag, Garfinkel et al.",
+      "year": "2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28345604/"
+    },
+    {
+      "id": "brainard2001",
+      "title": "Action spectrum for melatonin regulation in humans: evidence for a novel circadian photoreceptor",
+      "authors": "Brainard, Hanifin et al.",
+      "year": "2001",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11487664/"
+    },
+    {
+      "id": "lockley2003",
+      "title": "High sensitivity of the human circadian melatonin rhythm to resetting by short wavelength light",
+      "authors": "Lockley, Brainard et al.",
+      "year": "2003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12970330/"
+    },
+    {
+      "id": "berson2002",
+      "title": "Phototransduction by retinal ganglion cells that set the circadian clock",
+      "authors": "Berson, Dunn et al.",
+      "year": "2002",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11834835/"
+    },
+    {
+      "id": "nhlbi",
+      "title": "How Sleep Works: Sleep Phases and Stages",
+      "authors": "NHLBI, NIH",
+      "year": "2022",
+      "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep"
+    }
+  ],
+  "topics": [
+    {
+      "id": "noise",
+      "title": "Noise and sleep",
+      "implementation": "Generates continuous filtered brown-like noise locally using a leaky integrator, filters, and a 10-band EQ. No audio loop is played.",
+      "evidence": "Zhou studied pink noise. Stanchina studied white noise under recorded ICU-noise conditions. Papalambros studied pink-noise pulses timed to measured brain activity in older adults.",
+      "limitation": "These studies do not prove that this app improves sleep, prevents awakenings, outperforms other noise colors, or increases deep sleep. No EEG is measured.",
+      "references": [
+        "zhou2012",
+        "stanchina2005",
+        "papalambros2017"
+      ]
+    },
+    {
+      "id": "beats",
+      "title": "Optional beat tones",
+      "implementation": "Headphone mode plays separate tones in each channel; speaker mode modulates amplitude. Selectable rates (1.5, 5, 7.83, and 10 Hz) are sound settings, not brain measurements.",
+      "evidence": "Jirakittayakorn and Wongsawat studied EEG responses to a 6 Hz beat with a 250 Hz carrier. Padmanabhan studied pre-operative anxiety in a surgical setting.",
+      "limitation": "Neither study validates this app, its specific rates, insomnia treatment, or a guaranteed brainwave response.",
+      "references": [
+        "jirakittayakorn2017",
+        "padmanabhan2005"
+      ]
+    },
+    {
+      "id": "breathing",
+      "title": "Breathing timing guides",
+      "implementation": "Fixed timing cues: 4-7-8 (19 s), Box 4-4-4-4 (16 s), and 5.5 s in / 5.5 s out (11 s cycle, about 5.45 breaths/min). The 40 s ambient animation is decorative, not a breathing pace.",
+      "evidence": "Lehrer and Gevirtz discuss HRV biofeedback mechanisms. Laborde and colleagues outline how HRV is measured and reported.",
+      "limitation": "The app does not measure breathing, heart rate, or HRV, nor personalize a resonance frequency. Always follow a comfortable pace.",
+      "references": [
+        "lehrer2014",
+        "laborde2017"
+      ]
+    },
+    {
+      "id": "nature",
+      "title": "Nature-inspired textures",
+      "implementation": "Rain, ocean surf, forest breeze, and distant thunder are synthesized mathematically in memory.",
+      "evidence": "Gould van Praag and colleagues examined responses to naturalistic versus artificial sound recordings.",
+      "limitation": "That study did not test synthesized textures or establish sleep improvements. Sound preference is individual.",
+      "references": [
+        "gould2017"
+      ]
+    },
+    {
+      "id": "light",
+      "title": "Dark themes and screen light",
+      "implementation": "Provides low-brightness dark themes, a Pure OLED True Black theme, and an optional dimmed bedside clock mode.",
+      "evidence": "Brainard and Lockley studied spectral effects of controlled light exposure in humans. Berson studied photosensitive retinal cells in an animal model.",
+      "limitation": "RGB colors do not represent measured display spectra or light intensity. No melatonin measurements were performed for this app.",
+      "references": [
+        "brainard2001",
+        "lockley2003",
+        "berson2002"
+      ]
+    },
+    {
+      "id": "clock",
+      "title": "Bedtime estimates and session logs",
+      "implementation": "Subtracts 90 minutes per selected cycle plus a fixed 15-minute settling allowance. Session logs record app use and self-reported ratings locally.",
+      "evidence": "NHLBI describes sleep cycles as roughly 80 to 100 minutes and notes that sleep staging requires physiological recordings.",
+      "limitation": "Fixed math is a rough planning estimate, not a sleep-stage detector or wake-up guarantee. Self-reported ratings do not measure sleep duration or quality.",
+      "references": [
+        "nhlbi"
+      ]
+    },
+    {
+      "id": "presets",
+      "title": "Sound-design choices",
+      "implementation": "EQ presets, the 45-minute volume/filter taper, bass emphasis, and wake-tone tunings are subjective sound-design choices.",
+      "evidence": "Described strictly by the implemented DSP parameters. No clinical trial or acoustic calibration data is claimed.",
+      "limitation": "No claim is made for healing frequencies, calibrated headphone compensation, or safe listening SPL. Actual loudness depends on your speakers or headphones and system volume.",
+      "references": []
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+[graph]
+all-features = false
+targets = [
+    { triple = "aarch64-apple-darwin" },
+    { triple = "x86_64-apple-darwin" },
+    { triple = "x86_64-unknown-linux-gnu" },
+    { triple = "aarch64-unknown-linux-gnu" },
+]
+
+[advisories]
+version = 2
+yanked = "deny"
+ignore = []
+
+[licenses]
+version = 2
+confidence-threshold = 0.93
+allow = [
+    "0BSD",
+    "Apache-2.0",
+    "Apache-2.0 WITH LLVM-exception",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "MIT",
+    "OFL-1.1",
+    "Ubuntu-font-1.0",
+    "Unicode-3.0",
+    "Unlicense",
+    "Zlib",
+]
+
+[bans]
+multiple-versions = "warn"
+wildcards = "deny"
+allow-wildcard-paths = false
+deny = [
+    { crate = "reqwest" },
+    { crate = "ureq" },
+    { crate = "hyper" },
+    { crate = "curl" },
+    { crate = "curl-sys" },
+    { crate = "openssl" },
+    { crate = "openssl-sys" },
+    { crate = "rustls" },
+    { crate = "native-tls" },
+    { crate = "surf" },
+    { crate = "isahc" },
+    { crate = "attohttpc" },
+    { crate = "tokio" },
+    { crate = "async-std" },
+    { crate = "smol" },
+    { crate = "hyper-util" },
+    { crate = "tonic" },
+    { crate = "h2" },
+    { crate = "tungstenite" },
+    { crate = "tokio-tungstenite" },
+    { crate = "quinn" },
+    { crate = "rustls-webpki" },
+    { crate = "chrono" },
+    { crate = "rand" },
+]
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
+allow-git = []

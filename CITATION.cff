@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference this software or its formal verification architecture, please cite it using this metadata."
+title: "BrownNoiseGenerator"
+version: "4.1.0"
+date-released: "2026-12-30"
+license: MIT
+type: software
+abstract: "An offline, safe-Rust desktop application generating continuous brown-like noise, ambient textures, and bedtime-routine timers with lock-free bounded DSP and verifiable safety invariants."
+authors:
+  - name: "BrownNoiseGenerator Contributors"
+keywords:
+  - rust
+  - audio
+  - dsp
+  - brown-noise
+  - formal-verification
+  - security
+  - offline
