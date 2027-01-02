@@ -1,6 +1,12 @@
-# BrownNoiseGenerator
+![Warm illustration of a quiet bedroom at night, with soft sound waves drifting from a bedside laptop toward a made bed under moonlight](docs/images/readme-hero.webp)
 
-A small, offline, safe-Rust desktop app that generates continuous brown-like noise, gentle ambient textures, and bedtime-routine timers locally on macOS and Linux.
+# BrownNoise Sleep Aid
+
+Some nights the room is simply too quiet, and every small house sound — a fridge hum, a passing car, a partner turning over — lands at full volume. This app fills that silence with a steady, low brown noise you generate on your own machine, so the night sounds even and unremarkable and sleep has a chance to arrive. No account, no streaming, and nothing leaves the computer.
+
+**Status as of 2027-01-02:** Active. Latest release is version 4.1.0, published as a GitHub Release on 1 January 2027. The crate is named `brown_noise_rust` (library `brown_noise_core`); earlier drafts of this file called the project "BrownNoiseGenerator," which is not the repository or product name.
+
+A small, offline, safe-Rust desktop app that generates continuous brown-like noise, gentle ambient textures, and bedtime-routine timers locally on macOS and Linux. In this document, "safe Rust" means the code forbids `unsafe` blocks — Rust's opt-out of its memory-safety checks — entirely.
 
 It is designed as a focused, reusable showcase of first-principles desktop security: zero `unsafe` code, zero network client, zero shell execution, zero microphone access, lock-free real-time audio synthesis, and machine-verified safety invariants.
 
@@ -54,7 +60,7 @@ See [SECURITY.md](SECURITY.md), [docs/FORMAL_VERIFICATION.md](docs/FORMAL_VERIFI
 Requires Rust `1.95+`, Cargo, and native platform build tools (Xcode Command Line Tools on macOS; ALSA/X11/Wayland dev packages on Linux).
 
 ```sh
-git clone <repository-url>
+git clone https://github.com/RoRoRangler/BrownNoise_SleepAid.git
 cd BrownNoise_SleepAid
 
 # Build and run the optimized release binary
