@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to BrownNoiseGenerator are documented in this file.
+All notable changes to BrownNoise Sleep Aid are documented in this file.
 
 ## [4.1.0] - 2026-12-30
 

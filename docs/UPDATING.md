@@ -14,7 +14,7 @@ BrownNoiseGenerator intentionally has **no auto-updater**, no background network
    ```
 3. Optionally verify GitHub build provenance (requires `gh` CLI):
    ```sh
-   gh attestation verify <downloaded-file> --repo <owner>/<repo>
+   gh attestation verify <downloaded-file> --repo RoRoRangler/BrownNoise_SleepAid
    ```
 4. Replace the old app bundle or binary. Existing local settings and history files are preserved automatically:
    - macOS: `~/Library/Application Support/BrownNoiseStudio/`
